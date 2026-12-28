@@ -199,7 +199,6 @@
     }
 
     .photo-box {
-      aspect-ratio: 4 / 3;
       background: #e3ebf5;
       display: grid;
       place-items: center;
@@ -211,9 +210,15 @@
 
     .photo-box img {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      height: auto;
       display: block;
+    }
+
+    .photo-placeholder {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      display: grid;
+      place-items: center;
     }
 
     .candidate-body {
@@ -340,13 +345,12 @@
       <div class="container">
         <div class="section-header">
           <h2>Meet the Candidates</h2>
-          <p>Replace the placeholder boxes below with your official candidate photos.</p>
+          <p>Oscar Garcia Meza’s photo is linked directly; add Lindy Stork’s photo file when ready.</p>
         </div>
         <div class="candidates">
           <article class="candidate-card">
             <div class="photo-box">
-              <!-- Replace with: <img src="images/oscar-garcia-meza.jpg" alt="Oscar Garcia Meza" /> -->
-              <span>Photo Placeholder: Oscar Garcia Meza</span>
+              <img src="PXL_20260414_232855908_2.jpg" alt="Oscar Garcia Meza with community members" />
             </div>
             <div class="candidate-body">
               <span class="role">School Board Candidate</span>
@@ -360,8 +364,10 @@
 
           <article class="candidate-card">
             <div class="photo-box">
-              <!-- Replace with: <img src="images/lindy-stork.jpg" alt="Lindy Stork" /> -->
-              <span>Photo Placeholder: Lindy Stork</span>
+              <div class="photo-placeholder">
+                <!-- Replace with: <img src="lindy-stork.jpg" alt="Lindy Stork" /> -->
+                <span>Photo Placeholder: Lindy Stork</span>
+              </div>
             </div>
             <div class="candidate-body">
               <span class="role">School Board Candidate</span>
