@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Policies | Students First New Brunswick</title>
+  <style>
+    :root {
+      --navy: #14284b;
+      --blue: #1d5aa6;
+      --gold: #e5a93c;
+      --bg: #f7f9fc;
+      --surface: #ffffff;
+      --text: #1b2430;
+      --muted: #566375;
+      --border: #dce3ec;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.9rem 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 1.05rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .nav-links a.active,
+    .nav-links a:hover {
+      color: var(--navy);
+      background: #eef3f9;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--navy);
+      border-color: var(--border);
+    }
+
+    .page-hero {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #fff;
+      padding: 3.5rem 0;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: rgba(229, 169, 60, 0.2);
+      color: #ffe09d;
+      border: 1px solid rgba(229, 169, 60, 0.45);
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .page-hero h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      line-height: 1.15;
+      margin-bottom: 0.75rem;
+    }
+
+    .page-hero p {
+      color: #e6eef8;
+      font-size: 1.05rem;
+      max-width: 62ch;
+    }
+
+    section {
+      padding: 3.5rem 0;
+    }
+
+    .policy-list {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.75rem;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1.25rem;
+      align-items: start;
+    }
+
+    .policy-number {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: #eef3f9;
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 1.15rem;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--border);
+    }
+
+    .policy-card h2 {
+      font-size: 1.25rem;
+      color: var(--navy);
+      margin-bottom: 0.35rem;
+    }
+
+    .policy-card p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .cta-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-top: 2.5rem;
+    }
+
+    .cta-box h2 {
+      color: var(--navy);
+      font-size: 1.4rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .cta-box p {
+      color: var(--muted);
+    }
+
+    .cta-actions {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    footer {
+      background: var(--navy);
+      color: #dce6f2;
+      padding: 2rem 0;
+      margin-top: 2rem;
+      font-size: 0.92rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 640px) {
+      .policy-card {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <!-- Custom Logo -->
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="9" fill="#14284b" />
+          <path d="M8 15L18 10L28 15L18 20L8 15Z" fill="#e5a93c" />
+          <path d="M12 18.5V24.5C12 25.8 14.7 27 18 27C21.3 27 24 25.8 24 24.5V18.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <span>Students First NB</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a class="active" href="policies.html">Policies</a>
+        <a href="volunteer.html">Volunteer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Our Platform</span>
+        <h1>Policies &amp; Priorities</h1>
+        <p>
+          Oscar Garcia Meza and Lindy Stork are committed to transparency,
+          student well-being, and expanding real opportunities across
+          New Brunswick public schools.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="policy-list">
+          <article class="policy-card">
+            <div class="policy-number">1</div>
+            <div>
+              <h2>Record and Post BOE Meetings Online</h2>
+              <p>
+                Make audio and video recordings of Board of Education meetings and
+                post them online so parents, students, educators, and residents can
+                follow decisions on their own schedule.
+              </p>
+            </div>
+          </article>
+
+          <article class="policy-card">
+            <div class="policy-number">2</div>
+            <div>
+              <h2>School Discipline Task Force</h2>
+              <p>
+                Establish a task force to investigate and evaluate different models
+                of school discipline to ensure practices are fair, effective, and
+                supportive of a positive learning environment.
+              </p>
+            </div>
+          </article>
+
+          <article class="policy-card">
+            <div class="policy-number">3</div>
+            <div>
+              <h2>Accessible Mental Health Counseling</h2>
+              <p>
+                Make mental health counseling more accessible so students can get
+                timely, stigma-free support when they need it most.
+              </p>
+            </div>
+          </article>
+
+          <article class="policy-card">
+            <div class="policy-number">4</div>
+            <div>
+              <h2>Expanded High School Vocational Training</h2>
+              <p>
+                Offer more vocational training options at the high school level to
+                prepare students for strong careers and skilled trades alongside
+                traditional college pathways.
+              </p>
+            </div>
+          </article>
+
+          <article class="policy-card">
+            <div class="policy-number">5</div>
+            <div>
+              <h2>Transparent &amp; Inclusive Superintendent Process</h2>
+              <p>
+                Use a transparent and inclusive process when renewing an existing
+                Superintendent’s contract and when selecting a new
